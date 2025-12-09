@@ -1,0 +1,48 @@
+/* /Views/Shared/_Layout.cshtml.rz.scp.css */
+a.navbar-brand[b-sfxlfxl0pu] {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+}
+
+a[b-sfxlfxl0pu] {
+  color: #0077cc;
+}
+
+.btn-primary[b-sfxlfxl0pu] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.nav-pills .nav-link.active[b-sfxlfxl0pu],
+.nav-pills .show>.nav-link[b-sfxlfxl0pu] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.border-top[b-sfxlfxl0pu] {
+  border-top: 1px solid #e5e5e5;
+}
+
+.border-bottom[b-sfxlfxl0pu] {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow[b-sfxlfxl0pu] {
+  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+button.accept-policy[b-sfxlfxl0pu] {
+  font-size: 1rem;
+  line-height: inherit;
+}
+
+.footer[b-sfxlfxl0pu] {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  white-space: nowrap;
+  line-height: 60px;
+}

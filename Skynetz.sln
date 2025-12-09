@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Skynetz", "Skynetz.csproj", "{6915B493-A5FE-7D81-1B23-F75FB6E48898}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6915B493-A5FE-7D81-1B23-F75FB6E48898}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6915B493-A5FE-7D81-1B23-F75FB6E48898}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6915B493-A5FE-7D81-1B23-F75FB6E48898}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6915B493-A5FE-7D81-1B23-F75FB6E48898}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C117423B-BD94-441F-A345-0B74AAFCEE2B}
+	EndGlobalSection
+EndGlobal

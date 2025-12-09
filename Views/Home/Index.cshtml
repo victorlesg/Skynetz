@@ -1,0 +1,51 @@
+﻿@{
+    ViewData["Title"] = "Skynetz - Calculadora";
+    var planos = ViewBag.Planos as List<Skynetz.Models.Plano> ?? new();
+}
+
+<h1>Calculadora Skynetz</h1>
+
+<form id="calcForm">
+    <label>Origem(DDD): </label>
+    <select id="origem"
+            name="Origem">
+        <option value="">-- Selecione --</option>
+    </select>
+
+    <label>Destino (DDD): </label>
+    <select id="destino"
+            name="Destino">
+        <option value="">-- selecione --</option>
+    </select>
+    <label>Tempo (minutos): </label>
+    <input id="minutos"
+           name="Minutos"
+           type="number"
+           value="0"
+           min="0" />
+
+    <label>Plano: </label>
+    <select id="plan"
+            name="PlanId">
+        <option value="">(sem plano)</option>
+    </select>
+
+    <button type="submit">Calcular</button>
+</form>
+
+<div id="resultado">
+    <p>Com FaleMais: <span id="ComPlano">-</span></p>
+    <p>Sem FaleMais: <span id="SemPlano">-</span></p>
+</div>
+
+<script>
+    document.getElementById('calcFrom').addEventListner('submit', async function (e) {
+        e.preventDefault();
+        const origem = document.getElementById('origem').value;
+        const destino = document.getElementById('destino').value;
+        const minutos = parseInt(document.getElementById('minutos').value || '0');
+        const planoId = document.getElementById('plano').value || null;
+
+        const body = { Origem: origem, Destino: destino, Minutos: minutos, PlanoId: planoId, parseInt(planoId): null };
+    });
+</script>
